@@ -2654,3 +2654,13 @@
     status = "disabled";
 };
 /* end: remove pm8010_m */
+
+&msm_gpu {
+	qcom,chipid = <0x43030b00>;
+	qcom,gpu-model = "Adreno732";
+};
+
+&gmu {
+	mboxes = <&qmp_aop 0>;
+	mbox-names = "aop";
+};
