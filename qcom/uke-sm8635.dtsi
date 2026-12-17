@@ -2685,6 +2685,10 @@
 };
 /* end: remove pm8010_m */
 
+&pm8010_n {
+	status = "disabled";
+};
+
 &msm_gpu {
 	qcom,chipid = <0x43030b00>;
 	qcom,gpu-model = "Adreno732";
