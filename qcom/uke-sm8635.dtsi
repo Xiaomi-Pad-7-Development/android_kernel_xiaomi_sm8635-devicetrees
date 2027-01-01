@@ -2294,11 +2294,6 @@
 
 };
 
-&usb0 {
-	dwc3@a600000 {
-		maximum-speed = "super-speed";
- 	};
-};
 &usb_qmp_dp_phy {
 	status = "okay";
 	usb3,eyegram-tuning;
